@@ -1,0 +1,65 @@
+.text-1{
+    background-color: rgb(126, 165, 238);
+    border: 2px solid red;
+    border-radius: 30px;
+    text-align: center;
+}
+i{
+    color: red;
+}
+.we{
+    color: green;
+}
+.text-2{
+    background-color: yellow;
+    text-align: center;
+}
+.rasm-1{
+    margin-left: 80px;
+}
+.writ-1{
+    color: green;
+}
+.writ-2{
+    color: green;
+}
+.jonatish{
+    background-color: deepskyblue;
+    border: 2px solid deepskyblue;
+}
+.text-5{
+    background-color: yellow;
+    text-align: center;
+}
+table, th, td{
+ border:  1px solid white  ;
+ border-collapse: collapse;
+ text-align: center;
+ font-size: 20px;
+}
+.hayvon{
+    background-color: green;
+    color: aliceblue;
+}
+.qiziqarli{
+    background-color: blue;
+    color: aliceblue;
+}
+.red{
+    background-color: red;
+    color: aliceblue;
+}
+.black{
+    background-color: black;
+    color: aliceblue;
+}
+iframe{
+    margin-left: 120px;
+}
+.text-4{
+    background-color: yellow;
+    text-align: center;
+}
+textarea{
+    width: 1080px;
+}
